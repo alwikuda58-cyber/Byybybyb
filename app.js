@@ -22,15 +22,18 @@ import {
 } from
 "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
 
+
 const firebaseConfig = {
   apiKey: "AIzaSyBL8L52MAviiq2rWQ4GuEcFV_LL2Ag1X5k",
   authDomain: "apadahjir-7b771.firebaseapp.com",
+  databaseURL: "https://apadahjir-7b771-default-rtdb.firebaseio.com",
   projectId: "apadahjir-7b771",
   storageBucket: "apadahjir-7b771.firebasestorage.app",
   messagingSenderId: "52610492054",
-  appId: "1:52610492054:web:ff1068c88d3537465e04b7",
-  measurementId: "G-FECF06VCZ8"
+  appId: "1:52610492054:web:8f16f30b9ad115005e04b7",
+  measurementId: "G-YGELRQEKLY"
 };
+
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
