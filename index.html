@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Firebase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <section id="loginPage" class="card">
+      <h1 id="formTitle">Selamat Datang</h1>
+      <p id="formSubtitle">Login ke akun kamu</p>
+
+      <form id="authForm">
+        <input id="name" type="text" placeholder="Nama lengkap" hidden>
+        <input id="email" type="email" placeholder="Email" required>
+        <input id="password" type="password" placeholder="Password" required>
+        <button id="submitBtn" type="submit">Login</button>
+      </form>
+
+      <p id="message"></p>
+      <button id="forgotBtn" class="link">Lupa Password?</button>
+
+      <p>
+        <span id="switchLabel">Belum punya akun?</span>
+        <button id="switchBtn" class="link">Daftar</button>
+      </p>
+    </section>
+
+    <section id="userDashboard" class="card" hidden>
+      <h1>Dashboard Pengguna</h1>
+      <h2 id="userName"></h2>
+      <p id="userEmail"></p>
+      <p>UID: <span id="userUid"></span></p>
+      <button id="userLogout">Logout</button>
+    </section>
+
+    <section id="adminDashboard" class="card" hidden>
+      <h1>Admin Dashboard</h1>
+      <p>Selamat datang, Administrator!</p>
+
+      <h2>Total Pengguna: <span id="totalUsers">0</span></h2>
+
+      <button id="refreshUsers">Refresh Pengguna</button>
+      <p id="adminMessage"></p>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Nama</th>
+              <th>Email</th>
+              <th>UID</th>
+            </tr>
+          </thead>
+          <tbody id="usersTable"></tbody>
+        </table>
+      </div>
+
+      <button id="adminLogout">Logout Admin</button>
+    </section>
+
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
